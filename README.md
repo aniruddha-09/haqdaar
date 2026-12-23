@@ -1,5 +1,7 @@
 # Haqdaar
 
+**Live site: https://haqdaar-zeta.vercel.app**
+
 Find the Indian government schemes you can claim. Fill in one sentence about yourself, answer a few yes or no questions, and get a list with the papers you need and where to apply.
 
 ![The home page with the fill-in sentence](docs/home.png)
